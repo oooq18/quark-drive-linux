@@ -1,0 +1,21 @@
+{
+  "name": "QuarkDrive Linux UI 整理版",
+  "artifact_name": "QuarkDrive-0.2.3-ui1-x86_64.AppImage",
+  "version": "0.2.3-ui1",
+  "base_version": "0.2.3",
+  "platform": "linux-x86_64",
+  "release_channel": "stable",
+  "format": "AppImage",
+  "size_bytes": 97176056,
+  "sha256": "28fd3a50062a87532bba52fd701508b6cb8cfb4dffb162b082182b469a5ba8ea",
+  "preview": "preview.png",
+  "built_at": "2026-12-01",
+  "changes": [
+    "Remove the duplicate transfer-center entry from the left sidebar",
+    "Remove the duplicate transfer-center button from the top header",
+    "Keep the right-side transfer panel always visible",
+    "Remove the transfer panel close button",
+    "Keep existing account, file browsing, upload and download behavior"
+  ],
+  "notes": "Unofficial community build. Login cookies are not included. Reinstalling or updating the base client may overwrite this UI patch."
+}
