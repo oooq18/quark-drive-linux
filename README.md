@@ -25,6 +25,11 @@
 
 ## 下载与运行
 
+发布文件：
+
+- `QuarkDrive-0.2.3-ui1-x86_64.AppImage`
+- 下载地址：<https://github.com/oooq18/quark-drive-linux/releases/download/v0.2.3-ui1/QuarkDrive-0.2.3-ui1-x86_64.AppImage>
+
 ```bash
 chmod +x QuarkDrive-0.2.3-ui1-x86_64.AppImage
 ./QuarkDrive-0.2.3-ui1-x86_64.AppImage
